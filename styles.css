@@ -1,1 +1,28 @@
 /*  your css code here. If applicable */
+div{
+	background-color: green;
+	color: white;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 1px;
+  grid-template-areas:
+    "i1  i1  i1  i1"
+    "i2  i3  i4  i4"
+    "i2  i5  i5  i6"
+    "i2  i7  i8  i9"
+    "i2  i10 i10 i10";
+}
+
+#grid > div:nth-child(1)  { grid-area: i1; }
+#grid > div:nth-child(2)  { grid-area: i2; }
+#grid > div:nth-child(3)  { grid-area: i3; }
+#grid > div:nth-child(4)  { grid-area: i4; }
+#grid > div:nth-child(5)  { grid-area: i5; }
+#grid > div:nth-child(6)  { grid-area: i6; }
+#grid > div:nth-child(7)  { grid-area: i7; }
+#grid > div:nth-child(8)  { grid-area: i8; }
+#grid > div:nth-child(9)  { grid-area: i9; }
+#grid > div:nth-child(10) { grid-area: i10; }
